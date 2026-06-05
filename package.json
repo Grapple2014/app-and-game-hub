@@ -1,0 +1,10 @@
+{
+  "name": "personal-app-game-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "check": "node --check src/app.js && node --check server.mjs"
+  }
+}
